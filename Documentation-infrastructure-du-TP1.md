@@ -1,1 +1,38 @@
-> Documentation infrastructure du TP1
+> ### Délivrable attendu  
+
+> A la fin de ce laboratoire, il est attendu que vous produisiez une documentation complète et précise de l’infrastructure déployée dans ce TP et des procédures nécessaires pour la déployer.  
+> Cette documentation devra permettre à un potentiel futur collègue arrivant dans votre équipe de reproduire ces procédures sans autre ressource que votre document.  
+> Vous devrez soumettre ce travail sur le devoir Moodle ad-hoc avant le prochain TP.  
+> Documentez votre infrastructure ainsi que les étapes nécessaires pour la déployer.
+> Le document fourni doit permettre à un informaticien débutant de recréer la même infrastructure que vous sans autre ressource que votre document.
+
+1. Installer un hyperviseur VMware ESXi dans une VM sur votre machine locale  
+
+
+2.  Installer sur cet hyperviseur deux VMs centos 7 (ou autre). Installez les packages appropriés pour que : 
+    * La première puisse servir de client  
+    * La seconde puisse servir de serveur web  
+
+3. Configurez le vswitch de votre hyperviseur afin d’avoir deux ports groups (VLANs)  
+
+
+
+4. Créez une troisième machine virtuelle qui servira de routeur entre ces deux ports groups  
+
+
+
+5. Déplacez votre client dans un des port group  
+
+
+
+6. Déplacez votre serveur web dans l’autre port group  
+
+
+
+7. Assurez vous que vous pouvez afficher la page web du serveur depuis le client  
+
+
+
+8. Documentez votre infrastructure (cf. ci-dessous)  
+
+
