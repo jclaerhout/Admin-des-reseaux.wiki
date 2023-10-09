@@ -98,13 +98,29 @@ Pour cela rendez-vous sur VMware.
     voir point 1 du wiki.
 </details>
 
-<details open>
+<details>
 <summary>Ajouter 2 adaptateurs réseaux <b>port group 1</b> et <b>port group 2</b></summary>
     
    <img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93404848/2a863050-be8e-4cde-b42f-ddd3ff9f09fb" width="10000">
 
-
 </details>
+
+Sur le Router:
+
+* Editer "/etc/sysctl.conf"
+ajouter la ligne si elle nexiste pas ou mettre la valeur à <b>1</b>.
+
+```
+net.ipv4.ip_forward = 1
+``` 
+* executer le fichier avec la commande:
+```
+sysctl -p /etc/sysctl.conf
+```
+* redémarer le service:
+```
+service network restart
+```
 
 
 ## 5. Déplacez votre client dans un des port group  
