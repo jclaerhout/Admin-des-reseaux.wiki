@@ -197,8 +197,9 @@ Dans la <b>console</b> de la machine client:
 
 ## 7. Assurez vous que vous pouvez afficher la page web du serveur depuis le client  
 
-* Autoriser le trafic sur le port 80 sur le serveur
+* Autoriser le trafic sur le port 80 sur le serveur puis redémarrez le firewall
 ```
-firewall-cmd --add-port=80/tcp --permanent sudo firewall-cmd --reload
+firewall-cmd --add-port=80/tcp --permanent 
+firewall-cmd --reload
 ```
 
