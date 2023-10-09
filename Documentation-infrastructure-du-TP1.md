@@ -27,14 +27,28 @@
 * Choisissez 142 GB et laissez les autres options comme elles sont => **next**  
 > Tout acceptez jusqu'au bouton **finish** et terminer l'installation
 
-Laisser l'installation se faire en fournissant un mot de passe pour le root user
+Laisser l'installation se faire en fournissant un mot de passe pour l'utilisateur racine.  
 
+### Ajout d'un 'Hard Disk' pour stocker les VM.  
+
+Se rendre dans les réglages de votre VM :  
+* Dans le bandeau de VMware selectionner **VM** et ensuite **settings**
+
+<ins>Rendez-vous maintenant sur un navigateur web :</ins>  
+Allez à l'adresse IPv4 fournit par votre machine virtuelle pour pouvoir accéder à `ESXI Host Client`. Pour vous y connecter, vous allez devoir renseigner votre nom d'utilisateur (root) et votre mot de passe définit plus tôt.  
 
 </details>
 
 ## 2.  Installer sur cet hyperviseur deux VMs centos 7 (ou autre). Installez les packages appropriés pour que : 
     * La première puisse servir de client  
     * La seconde puisse servir de serveur web  
+
+<details>
+
+<ins>Sur `ESXI Host Client`</ins>
+Installer deux VM CentOS7
+
+</details>  
 
 ## 3. Configurez le vswitch de votre hyperviseur afin d’avoir deux ports groups (VLANs)  
 
