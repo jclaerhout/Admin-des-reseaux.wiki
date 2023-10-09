@@ -65,6 +65,12 @@ Cliquez ensuite sur "créer un répertoire". Appelez le repertoire "CentOS7" pou
 Sélectionnez votre répertoire et cliquez maintenant sur "télécharger". Maintenant, sélectionnez votre ISO de centOS7 qui se trouve sur votre machine locale.  
 Après ces manipulations, votre explorateur de banque de données devrait ressembler au screenchot ci-dessous : <details><summary>Screenshot</summary>![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/21a52ad6-6231-46f9-8962-50dd0e21c5cb)</details>
 
+> Avec tout ça, on va pouvoir créer nos machines client et server.  
+Pour cette étape, l'on va utiliser des screenshot car il y a pas mal d'option.  
+
+<details><summary>Création des VM</summary>
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/9b349525-bb41-4591-812a-cfff3144f897)</details>
+
 
 </details>  
 
