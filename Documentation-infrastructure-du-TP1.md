@@ -26,16 +26,16 @@
 > Tout acceptez jusqu'au bouton **finish** et terminer l'installation.<details><summary>Screenshot de la config finale</summary>![Screenshot_24](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/19085420-d42e-4d89-96a1-905dea05dd0e)</details>
 
 La machine va se lancer automatiquement et il va donc falloir installer ESXI.  
-Il vous reste plus que quelques petites étapes a réaliser avant d'en finir avec cette installation : 
-* Accepter la license `EULA`  
+Il ne vous reste plus que quelques petites étapes à réaliser avant d'en finir avec cette installation : 
+* Accepter la licence `EULA`  
 * Choisir un disque pour l'installation.
-    * Choisissez évidemment le disque de 142 GB qui vous avez créer précédemment.  
+    * Choisissez évidemment le disque de 142 GB que vous aviez créé précédemment.  
 * Sélectionnez la disposition de clavier qui correspond à votre machine.  
 * Choisissez un mot de passe pour l'utilisateur racine.  
 * Valider la configuration en appuyant sur la touche `F11`. 
 * Redémarrer la VM avec l'option  `Remove the installation media before rebooting`.  
 
-Si tout s'est bien déroulé, après le reboot de la machine, vous devrez vous retrouver sur la page ci-dessous : 
+Si tout s'est bien déroulé, après le redémarrage de la machine, vous devriez vous retrouver sur la page ci-dessous : 
  
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/04f638e2-f6dd-4638-80c9-2e5232141a3a)
 
