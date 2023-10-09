@@ -63,7 +63,26 @@ Maintenant, cliquez sur "stockage" ensuite sur "explorateur de banque de donnée
 
 Cliquez ensuite sur "créer un répertoire". Appelez le repertoire "CentOS7" pour le reconnaitre par après.  
 Sélectionnez votre répertoire et cliquez maintenant sur "télécharger". Maintenant, sélectionnez votre ISO de centOS7 qui se trouve sur votre machine locale.  
-Après ces manipulations, votre explorateur de banque de données devrait ressembler au screenchot ci-dessous : <details><summary>Screenshot</summary>![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/21a52ad6-6231-46f9-8962-50dd0e21c5cb)</details>
+Après ces manipulations, votre explorateur de banque de données devrait ressembler au screenchot ci-dessous : <details><summary>Screenshot</summary>![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/21a52ad6-6231-46f9-8962-50dd0e21c5cb)</details>  
+
+> Avant de pouvoir créer les VM, il va falloir ajouter un disque pour pouvoir les stocker.  
+Pour cela rendez-vous sur VMware.
+
+> Il est maintenant temps de créer les VM!  
+> On va utiliser des images pour ce point cela simplifiera les choses.
+
+<details>
+<summary>Création des VM</summary>
+* Revenez sur l'onglet "Machines virtuelles" et cliquez sur "Créer/enregistre une machine virtuelle"
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/4965dee4-8df0-4f7d-b04f-09cb8d1cc498)
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/26fbd147-e5d1-4181-bc45-62a825c935c6)
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/d9f078a2-acfa-4c63-90e5-b365cdb6466f)
+
+
+</details>
 
 
 </details>  
