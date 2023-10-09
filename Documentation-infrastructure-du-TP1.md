@@ -201,6 +201,3 @@ Dans la <b>console</b> de la machine client:
 
 
 
-## 8. Documentez votre infrastructure (cf. ci-dessous)  
-
-
