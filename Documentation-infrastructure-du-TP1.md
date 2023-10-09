@@ -24,7 +24,8 @@
 * 2 coeurs => **next**  
 * 4 GB => **next**  
 > Acceptez toutes les options jusqu'à 'Specify Disk Capacity'  
-* Choisissez 142 GB => **next**  
+* Choisissez 142 GB et laissez les autres options comme elles sont => **next**  
+> Tout acceptez jusqu'au bouton **finish** et terminer l'installation
 
 
 
