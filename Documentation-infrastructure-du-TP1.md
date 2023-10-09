@@ -40,7 +40,7 @@ Si tout s'est bien déroulé, après le reboot de la machine, vous devrez vous r
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/04f638e2-f6dd-4638-80c9-2e5232141a3a)
 
 Ce qui est souligné en rouge est l'adresse IPv4 à rentrer dans votre navigateur pour accéder à `ESXI Host Client`.  
-Faite le et passez au point suivant.  
+Faites-le et passez au point suivant.  
 
 ## 2.  Installer sur l'hyperviseur du point 1 deux VMs centos 7 (ou autre).  
 Il va falloir y installer les packages appropriés pour que : 
