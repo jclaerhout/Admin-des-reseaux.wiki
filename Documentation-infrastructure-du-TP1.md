@@ -202,6 +202,4 @@ Dans la <b>console</b> de la machine client:
 firewall-cmd --add-port=80/tcp --permanent 
 firewall-cmd --reload
 ```
-* <details><summary>Après ça vous devriez pouvoir atteindre le site</summary>
-<img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93406828/b39240c0-3e4c-495c-bc4b-62088e2abaf2">
-<img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93406828/63e846e4-f382-4882-9d4c-2052eb558bda"></details>
+* <details><summary>Après ça vous devriez pouvoir atteindre le site</summary><img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93406828/b39240c0-3e4c-495c-bc4b-62088e2abaf2"><img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93406828/63e846e4-f382-4882-9d4c-2052eb558bda"></details>
