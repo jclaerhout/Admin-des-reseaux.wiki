@@ -12,20 +12,18 @@
 
 ## 1. Installer un hyperviseur VMware ESXi dans une VM sur votre machine locale  
 
-<details>  
-
 ### Création de votre VM local 
 <ins>Sur VMware :</ins>  
 * File -> New Virtual Machine  
 * Custom => **next**  
 * Option : `Hardware` ESXI 7.0  => **next**  
-* Option : `installer disc image file (iso)` sélectionner le chemin de votre iso ESXI 7.0 => **next**  
+* Option : `installer disc image file (iso)` sélectionner le chemin de votre iso ESXI 7.0 => **next**<details><summary>Screenshot</summary>![Screenshot_20](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/3f9e9bac-2f8f-4978-831c-65f721c9e213)</details>
 * Choisissez un nom pour votre machine ainsi que sa destination sur votre machine => **next**  
 * 2 coeurs => **next**  
 * 4 GB => **next**  
 > Acceptez toutes les options jusqu'à 'Specify Disk Capacity'  
 * Choisissez 142 GB et laissez les autres options comme elles sont => **next**  
-> Tout acceptez jusqu'au bouton **finish** et terminer l'installation
+> Tout acceptez jusqu'au bouton **finish** et terminer l'installation.<details><summary>Screenshot de la config finale</summary>![Screenshot_24](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/19085420-d42e-4d89-96a1-905dea05dd0e)</details>
 
 La machine va se lancer automatiquement et il va donc falloir installer ESXI.  
 Il vous reste plus que quelques petites étapes a réaliser avant d'en finir avec cette installation : 
@@ -43,8 +41,6 @@ Si tout s'est bien déroulé, après le reboot de la machine, vous devrez vous r
 
 Ce qui est souligné en rouge est l'adresse IPv4 à rentrer dans votre navigateur pour accéder à `ESXI Host Client`.  
 Faite le et passez au point suivant.  
-
-</details>
 
 ## 2.  Installer sur l'hyperviseur du point 1 deux VMs centos 7 (ou autre).  
 Il va falloir y installer les packages appropriés pour que : 
