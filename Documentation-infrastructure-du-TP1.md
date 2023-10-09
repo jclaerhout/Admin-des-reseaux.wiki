@@ -73,14 +73,18 @@ En étant sur votre VM ESXI, cliquez dans le bandeau d'option de VMware sur "VM"
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/a835323e-afe0-46a1-8f71-d24ddfb5b382)
 </details>  
+
 Cliquez sur "Add" ensuite sur "Hard Disk".  
-Cliquez ensuite sur "next" jusqu'à l'option "Specify disk capacity". Vous pouvez donner 142 GB au disque.
+Cliquez ensuite sur "next" jusqu'à l'option "Specify disk capacity". Vous pouvez donner 50 GB au disque.  
+Acceptez le reste jusqu'au bouton finish. Cela créera le disque.  
+Pour finir d'installer le disque, il faut redémarrer la VM.  
 
 > Il est maintenant temps de créer les VM!  
 > On va utiliser des images pour ce point cela simplifiera les choses.
 
 <details>
-<summary>Création des VM</summary>
+<summary>Création des VM</summary>  
+
 * Revenez sur l'onglet "Machines virtuelles" et cliquez sur "Créer/enregistre une machine virtuelle"
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/4965dee4-8df0-4f7d-b04f-09cb8d1cc498)
@@ -89,9 +93,19 @@ Cliquez ensuite sur "next" jusqu'à l'option "Specify disk capacity". Vous pouve
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/d9f078a2-acfa-4c63-90e5-b365cdb6466f)
 
-</details>
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/554871b2-bfe9-405b-9348-0a1121f05d30)
 
-</details> 
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/a5d9de1d-b4e4-4fbd-a106-aaa8e7ae4df6)
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/82ac0d66-574f-42a2-b872-416f6146fa75)
+
+Cliquez sur terminer et votre VM se créera!
+
+</details>  
+Il faut évidemment reproduire cette étape deux fois. Une fois pour la VM client et une fois pour la VM server.
+
+</details>  
+
 ## 3. Configurez le vswitch de votre hyperviseur afin d’avoir deux ports groups (VLANs)  
 
 <details>
