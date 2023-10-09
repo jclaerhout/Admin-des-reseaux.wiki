@@ -203,6 +203,8 @@ firewall-cmd --add-port=80/tcp --permanent
 firewall-cmd --reload
 ```
 * Après ça vous devriez pouvoir atteindre le site
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/93406828/b39240c0-3e4c-495c-bc4b-62088e2abaf2)
+
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/93406828/63e846e4-f382-4882-9d4c-2052eb558bda)
 
 
