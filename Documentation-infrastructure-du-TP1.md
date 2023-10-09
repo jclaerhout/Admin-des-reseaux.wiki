@@ -40,8 +40,8 @@ Allez à l'adresse IPv4 fournit par votre machine virtuelle pour pouvoir accéde
 </details>
 
 ## 2.  Installer sur cet hyperviseur deux VMs centos 7 (ou autre). Installez les packages appropriés pour que : 
-    * La première puisse servir de client  
-    * La seconde puisse servir de serveur web  
+* La première puisse servir de client  
+* La seconde puisse servir de serveur web  
 
 <details>
 
