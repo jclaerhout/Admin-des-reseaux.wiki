@@ -12,7 +12,24 @@
 
 ## 1. Installer un hyperviseur VMware ESXi dans une VM sur votre machine locale  
 
+<details>  
 
+### Création de votre VM local 
+<ins>Sur VMware :</ins>  
+* File -> New Virtual Machine  
+* Custom => **next**  
+* Option : `Hardware` ESXI 7.0  => **next**  
+* Option : `installer disc image file (iso)` sélectionner le chemin de votre iso ESXI 7.0 => **next**  
+* Choisissez un nom pour votre machine ainsi que sa destination sur votre machine => **next**  
+* 2 coeurs => **next**  
+* 4 GB => **next**  
+> Acceptez toutes les options jusqu'à 'Specify Disk Capacity'  
+* Choisissez 142 GB => **next**  
+
+
+
+
+</details>
 
 ## 2.  Installer sur cet hyperviseur deux VMs centos 7 (ou autre). Installez les packages appropriés pour que : 
     * La première puisse servir de client  
