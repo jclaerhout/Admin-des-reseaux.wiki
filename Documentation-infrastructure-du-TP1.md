@@ -42,15 +42,7 @@ Si tout s'est bien déroulé, après le reboot de la machine, vous devrez vous r
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/04f638e2-f6dd-4638-80c9-2e5232141a3a)
 
 Ce qui est souligné en rouge est l'adresse IPv4 à rentrer dans votre navigateur pour accéder à `ESXI Host Client`.  
-Faite le et passez au point suivant.
-
-### Ajout d'un 'Hard Disk' pour stocker les VM.  
-
-Se rendre dans les réglages de votre VM :  
-* Dans le bandeau de VMware selectionner **VM** et ensuite **settings**
-
-<ins>Rendez-vous maintenant sur un navigateur web :</ins>  
-Allez à l'adresse IPv4 fournit par votre machine virtuelle pour pouvoir accéder à `ESXI Host Client`. Pour vous y connecter, vous allez devoir renseigner votre nom d'utilisateur (root) et votre mot de passe définit plus tôt.  
+Faite le et passez au point suivant.  
 
 </details>
 
