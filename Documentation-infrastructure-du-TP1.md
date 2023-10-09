@@ -57,7 +57,9 @@ Vous vous retrouver maintenant sur une page de connexion.
 * **Nom d'utilisateur** : root  
 * **mot de passe** : votre mot de passe  
 
-Une fois connecté, vous voila sur l'interface ESXI Host Client!
+Une fois connecté, vous voila sur l'interface ESXI Host Client!<details><summary>Screenshot</summary>![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/0a60ffb2-fb99-40be-997b-f94b6795751e)</details>  
+
+
 
 </details>  
 
