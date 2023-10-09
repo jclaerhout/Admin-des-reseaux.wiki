@@ -4,11 +4,6 @@
 * Alassane Wone
 * Florian Scalais
 
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
-
 # Ressources  
 ● [Une ISO d’installation de vmware ESXi 7](https://www.vmware.com/be/products/esxi-and-esx.html)  
 ● [l’ISO d’installation de centos](http://mirror.centos.org/centos/7/os/x86_64/) (iso netinstall)  
