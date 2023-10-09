@@ -66,7 +66,15 @@ Sélectionnez votre répertoire et cliquez maintenant sur "télécharger". Maint
 Après ces manipulations, votre explorateur de banque de données devrait ressembler au screenchot ci-dessous : <details><summary>Screenshot</summary>![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/21a52ad6-6231-46f9-8962-50dd0e21c5cb)</details>  
 
 > Avant de pouvoir créer les VM, il va falloir ajouter un disque pour pouvoir les stocker.  
-Pour cela rendez-vous sur VMware.
+Pour cela rendez-vous sur VMware.  
+
+En étant sur votre VM ESXI, cliquez dans le bandeau d'option de VMware sur "VM" et ensuite sur "settings"
+<details><summary>Screenshot</summary>
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/a835323e-afe0-46a1-8f71-d24ddfb5b382)
+</details>  
+Cliquez sur "Add" ensuite sur "Hard Disk".  
+Cliquez ensuite sur "next" jusqu'à l'option "Specify disk capacity". Vous pouvez donner 142 GB au disque.
 
 > Il est maintenant temps de créer les VM!  
 > On va utiliser des images pour ce point cela simplifiera les choses.
@@ -81,12 +89,9 @@ Pour cela rendez-vous sur VMware.
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/d9f078a2-acfa-4c63-90e5-b365cdb6466f)
 
-
 </details>
 
-
-</details>  
-
+</details> 
 ## 3. Configurez le vswitch de votre hyperviseur afin d’avoir deux ports groups (VLANs)  
 
 <details>
