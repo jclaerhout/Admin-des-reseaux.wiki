@@ -3,8 +3,8 @@
 > A la fin de ce laboratoire, il est attendu que vous produisiez une documentation complète et précise de l’infrastructure déployée dans ce TP et des procédures nécessaires pour la déployer.  
 > Cette documentation devra permettre à un potentiel futur collègue arrivant dans votre équipe de reproduire ces procédures sans autre ressource que votre document.  
 > Vous devrez soumettre ce travail sur le devoir Moodle ad-hoc avant le prochain TP.  
-> Documentez votre infrastructure ainsi que les étapes nécessaires pour la déployer.
-> Le document fourni doit permettre à un informaticien débutant de recréer la même infrastructure que vous sans autre ressource que votre document.
+> Documentez votre infrastructure ainsi que les étapes nécessaires pour la déployer.  
+> Le document fourni doit permettre à un informaticien débutant de recréer la même infrastructure que vous sans autre ressource que votre document.  
 
 # Ressources  
 ● [Une ISO d’installation de vmware ESXi 7](https://www.vmware.com/be/products/esxi-and-esx.html)  
@@ -27,7 +27,22 @@
 * Choisissez 142 GB et laissez les autres options comme elles sont => **next**  
 > Tout acceptez jusqu'au bouton **finish** et terminer l'installation
 
-Laisser l'installation se faire en fournissant un mot de passe pour l'utilisateur racine.  
+La machine va se lancer automatiquement et il va donc falloir installer ESXI.  
+Il vous reste plus que quelques petites étapes a réaliser avant d'en finir avec cette installation : 
+* Accepter la license `EULA`  
+* Choisir un disque pour l'installation.
+    * Choisissez évidemment le disque de 142 GB qui vous avez créer précédemment.  
+* Sélectionnez la disposition de clavier qui correspond à votre machine.  
+* Choisissez un mot de passe pour l'utilisateur racine.  
+* Valider la configuration en appuyant sur la touche `F11`. 
+* Redémarrer la VM avec l'option  `Remove the installation media before rebooting`.  
+
+Si tout s'est bien déroulé, après le reboot de la machine, vous devrez vous retrouver sur la page ci-dessous : 
+ 
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/04f638e2-f6dd-4638-80c9-2e5232141a3a)
+
+Ce qui est souligné en rouge est l'adresse IPv4 à rentrer dans votre navigateur pour accéder à `ESXI Host Client`.  
+Faite le et passez au point suivant.
 
 ### Ajout d'un 'Hard Disk' pour stocker les VM.  
 
@@ -59,6 +74,10 @@ Installer deux VM CentOS7
 
 
 ## 5. Déplacez votre client dans un des port group  
+<details>
+<summary>Choisir le "port group 1" dans le paramètre "Adaptateur réseau 1" de la machine client</summary><br>
+    **insérer image**
+</details>
 
 
 
