@@ -35,7 +35,7 @@ Il ne vous reste plus que quelques petites étapes à réaliser avant d'en finir
 * Valider la configuration en appuyant sur la touche `F11`. 
 * Redémarrer la VM avec l'option  `Remove the installation media before rebooting`.  
 
-Si tout s'est bien déroulé, après le reboot de la machine, vous devrez vous retrouver sur la page ci-dessous : 
+Si tout s'est bien déroulé, après le redémarrage de la machine, vous devriez vous retrouver sur la page ci-dessous : 
  
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/04f638e2-f6dd-4638-80c9-2e5232141a3a)
 
