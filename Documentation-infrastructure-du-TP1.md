@@ -46,14 +46,22 @@ Faite le et passez au point suivant.
 
 </details>
 
-## 2.  Installer sur cet hyperviseur deux VMs centos 7 (ou autre). Installez les packages appropriés pour que : 
+## 2.  Installer sur l'hyperviseur du point 1 deux VMs centos 7 (ou autre).  
+Il va falloir y installer les packages appropriés pour que : 
 * La première puisse servir de client  
 * La seconde puisse servir de serveur web  
 
 <details>
 
-<ins>Sur `ESXI Host Client`</ins>
-Installer deux VM CentOS7
+### Connexion à ESXI Host Client
+Une fois l'adresse IP entrée, il est possible que votre navigateur vous avertisse que le site n'est pas protéger. Mais pas d'inquiétude vous pouvez simplement continuer la procédure.  
+
+Vous vous retrouver maintenant sur une page de connexion.  
+
+* **Nom d'utilisateur** : root  
+* **mot de passe** : votre mot de passe  
+
+Une fois connecté, vous voila sur l'interface ESXI Host Client!
 
 </details>  
 
