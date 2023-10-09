@@ -207,4 +207,4 @@ firewall-cmd --reload
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/93406828/63e846e4-f382-4882-9d4c-2052eb558bda)
 
-</details
+</details>
