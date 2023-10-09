@@ -26,21 +26,21 @@
 > Tout acceptez jusqu'au bouton **finish** et terminer l'installation.<details><summary>Screenshot de la config finale</summary>![Screenshot_24](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/19085420-d42e-4d89-96a1-905dea05dd0e)</details>
 
 La machine va se lancer automatiquement et il va donc falloir installer ESXI.  
-Il ne vous reste plus que quelques petites étapes à réaliser avant d'en finir avec cette installation : 
-* Accepter la licence `EULA`  
+Il vous reste plus que quelques petites étapes a réaliser avant d'en finir avec cette installation : 
+* Accepter la license `EULA`  
 * Choisir un disque pour l'installation.
-    * Choisissez évidemment le disque de 142 GB que vous avez créé précédemment.  
+    * Choisissez évidemment le disque de 142 GB qui vous avez créer précédemment.  
 * Sélectionnez la disposition de clavier qui correspond à votre machine.  
 * Choisissez un mot de passe pour l'utilisateur racine.  
 * Valider la configuration en appuyant sur la touche `F11`. 
 * Redémarrer la VM avec l'option  `Remove the installation media before rebooting`.  
 
-Si tout s'est bien déroulé, après le redémarrage de la machine, vous devriez vous retrouver sur la page ci-dessous : 
+Si tout s'est bien déroulé, après le reboot de la machine, vous devrez vous retrouver sur la page ci-dessous : 
  
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/04f638e2-f6dd-4638-80c9-2e5232141a3a)
 
 Ce qui est souligné en rouge est l'adresse IPv4 à rentrer dans votre navigateur pour accéder à `ESXI Host Client`.  
-Faites-le et passez au point suivant.  
+Faite le et passez au point suivant.  
 
 ## 2.  Installer sur l'hyperviseur du point 1 deux VMs centos 7 (ou autre).  
 Il va falloir y installer les packages appropriés pour que : 
@@ -65,12 +65,6 @@ Cliquez ensuite sur "créer un répertoire". Appelez le repertoire "CentOS7" pou
 Sélectionnez votre répertoire et cliquez maintenant sur "télécharger". Maintenant, sélectionnez votre ISO de centOS7 qui se trouve sur votre machine locale.  
 Après ces manipulations, votre explorateur de banque de données devrait ressembler au screenchot ci-dessous : <details><summary>Screenshot</summary>![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/21a52ad6-6231-46f9-8962-50dd0e21c5cb)</details>
 
-> Avec tout ça, on va pouvoir créer nos machines client et server.  
-Pour cette étape, l'on va utiliser des screenshot car il y a pas mal d'option.  
-
-<details><summary>Création des VM</summary>
-![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/9b349525-bb41-4591-812a-cfff3144f897)</details>
-
 
 </details>  
 
@@ -80,6 +74,18 @@ Pour cette étape, l'on va utiliser des screenshot car il y a pas mal d'option.
 
 ## 4. Créez une troisième machine virtuelle qui servira de routeur entre ces deux ports groups  
 
+<details>
+    <summary>Créer la machine virtuelle</summary>
+    voir point 1 du wiki.
+</details>
+
+<details open>
+<summary>Ajouter 2 adaptateurs réseaux <b>port group 1</b> et <b>port group 2</b></summary>
+    
+   <img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93404848/2a863050-be8e-4cde-b42f-ddd3ff9f09fb" width="10000">
+
+
+</details>
 
 
 ## 5. Déplacez votre client dans un des port group  
