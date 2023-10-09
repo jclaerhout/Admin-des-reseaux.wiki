@@ -59,6 +59,11 @@ Vous vous retrouver maintenant sur une page de connexion.
 
 Une fois connecté, vous voila sur l'interface ESXI Host Client!<details><summary>Screenshot</summary>![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/0a60ffb2-fb99-40be-997b-f94b6795751e)</details>  
 
+Maintenant, cliquez sur "stockage" ensuite sur "explorateur de banque de données"<details><summary>Screenshot</summary>![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/b56cfce8-67d6-464e-8852-2a94b0fc6aab)</details>
+
+Cliquez ensuite sur "créer un répertoire". Appelez le repertoire "CentOS7" pour le reconnaitre par après.  
+Sélectionnez votre répertoire et cliquez maintenant sur "télécharger". Maintenant, sélectionnez votre ISO de centOS7 qui se trouve sur votre machine locale.  
+Après ces manipulations, votre explorateur de banque de données devrait ressembler au screenchot ci-dessous : <details><summary>Screenshot</summary>![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/21a52ad6-6231-46f9-8962-50dd0e21c5cb)</details>
 
 
 </details>  
