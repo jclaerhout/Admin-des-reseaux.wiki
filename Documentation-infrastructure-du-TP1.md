@@ -71,14 +71,61 @@ Une fois connecté, vous voila sur l'interface ESXI Host Client!
 
 ## 5. Déplacez votre client dans un des port group  
 <details>
-<summary>Choisir le "port group 1" dans le paramètre "Adaptateur réseau 1" de la machine client</summary><br>
-    **insérer image**
+<summary>Assigner le port group 1</summary>
+ Dans les <b>paramètres</b> de la machine client:
+
+* <details>
+    <summary><i>"Adaptateur réseau 1" &rarr; "Port group 1"</i></summary><br>
+    
+    <img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93404848/41abeb13-812a-4990-bc24-4c85ad79b939" width="600">
+  
+     <img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93404848/2854f77f-4379-454d-88c8-1d71f306dcbc" width="600">
+
+</details>
 </details>
 
 
 
-## 6. Déplacez votre serveur web dans l’autre port group  
+<Details>
+    <summary>Paramétrer "nmtui" du client</summary>
+Dans la <b>console</b> de la machine client:  
 
+* Ecrire "nmtui"
+   
+* <details>
+     <summary>Dans le pop up: <i>"modifier une connection" &rarr;"ens192"&rarr; "Modifier..."</i></summary><br>
+
+     ![Enregistrement 2023-10-09 123832_1](https://github.com/jclaerhout/Admin-des-reseaux/assets/93404848/58798add-80d5-4e1c-b152-16e7018293f1)
+
+   </details>
+    
+* Sous <i>"CONFIGURATION IPv4":</i>
+
+     * <details>
+         <summary>changer l'IPv4, la passerelle et le serveur dns</i></summary><br>
+        
+         <img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93404848/a786b876-dc89-4a6c-aa92-29c7bc3bb41f" width="600">
+
+       </details>
+</Details>
+
+
+    
+## 6. Déplacez votre serveur web dans l’autre port group  
+<details>
+<summary>Assigner le port group 2</summary>
+ 
+* <details>
+    <summary><i>"Adaptateur réseau 1" &rarr; "Port group <b>2</b>"</i></summary><br>
+
+    Attention, choisir le 2 est important.
+    
+    <img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93404848/f037754b-a094-45d1-ab67-c06aad96d5b1" width="600">
+
+    <img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93404848/c34f85ce-68db-43c3-9b0f-b9a98a9dc22c" width="600">
+
+</details>
+</details>
 
 
 ## 7. Assurez vous que vous pouvez afficher la page web du serveur depuis le client  
