@@ -26,7 +26,7 @@
 > Tout acceptez jusqu'au bouton **finish** et terminer l'installation.<details><summary>Screenshot de la config finale</summary>![Screenshot_24](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/19085420-d42e-4d89-96a1-905dea05dd0e)</details>
 
 La machine va se lancer automatiquement et il va donc falloir installer ESXI.  
-Il vous reste plus que quelques petites étapes a réaliser avant d'en finir avec cette installation : 
+Il ne vous reste plus que quelques petites étapes à réaliser avant d'en finir avec cette installation : 
 * Accepter la license `EULA`  
 * Choisir un disque pour l'installation.
     * Choisissez évidemment le disque de 142 GB qui vous avez créer précédemment.  
