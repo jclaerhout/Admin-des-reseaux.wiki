@@ -27,7 +27,7 @@
 * Choisissez 142 GB et laissez les autres options comme elles sont => **next**  
 > Tout acceptez jusqu'au bouton **finish** et terminer l'installation
 
-
+Laisser l'installation se faire en fournissant un mot de passe pour le root user
 
 
 </details>
