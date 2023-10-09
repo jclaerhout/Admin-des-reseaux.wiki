@@ -93,10 +93,7 @@ Pour cela rendez-vous sur VMware.
 
 ## 4. Créez une troisième machine virtuelle qui servira de routeur entre ces deux ports groups  
 
-<details>
-    <summary>Créer la machine virtuelle</summary>
-    voir point 1 du wiki.
-</details>
+Créer la machine virtuelle (voir point 1 du wiki).
 
 <details>
 <summary>Ajouter 2 adaptateurs réseaux <b>port group 1</b> et <b>port group 2</b></summary>
