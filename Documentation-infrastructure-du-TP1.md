@@ -27,9 +27,9 @@
 
 La machine va se lancer automatiquement et il va donc falloir installer ESXI.  
 Il ne vous reste plus que quelques petites étapes à réaliser avant d'en finir avec cette installation : 
-* Accepter la license `EULA`  
+* Accepter la licence `EULA`  
 * Choisir un disque pour l'installation.
-    * Choisissez évidemment le disque de 142 GB qui vous avez créer précédemment.  
+    * Choisissez évidemment le disque de 142 GB que vous avez créé précédemment.  
 * Sélectionnez la disposition de clavier qui correspond à votre machine.  
 * Choisissez un mot de passe pour l'utilisateur racine.  
 * Valider la configuration en appuyant sur la touche `F11`. 
