@@ -1,10 +1,13 @@
-> ### Délivrable attendu  
+## Auteurs de la documentation rédigée le 09/10/2023
+* Julien Claerhout
+* Justin Hespel Louis
+* Alassane Wone
+* Florian Scalais
 
-> A la fin de ce laboratoire, il est attendu que vous produisiez une documentation complète et précise de l’infrastructure déployée dans ce TP et des procédures nécessaires pour la déployer.  
-> Cette documentation devra permettre à un potentiel futur collègue arrivant dans votre équipe de reproduire ces procédures sans autre ressource que votre document.  
-> Vous devrez soumettre ce travail sur le devoir Moodle ad-hoc avant le prochain TP.  
-> Documentez votre infrastructure ainsi que les étapes nécessaires pour la déployer.  
-> Le document fourni doit permettre à un informaticien débutant de recréer la même infrastructure que vous sans autre ressource que votre document.  
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 
 # Ressources  
 ● [Une ISO d’installation de vmware ESXi 7](https://www.vmware.com/be/products/esxi-and-esx.html)  
