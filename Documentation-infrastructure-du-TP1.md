@@ -103,6 +103,7 @@ Cliquez sur terminer et votre VM se créera!
 
 </details>  
 Il faut évidemment reproduire cette étape deux fois. Une fois pour la VM client et une fois pour la VM server.
+Maintenant il ne reste plus qu'a mettre les VM sous tension lancer l'installation de CentOS7.
 
 </details>  
 
