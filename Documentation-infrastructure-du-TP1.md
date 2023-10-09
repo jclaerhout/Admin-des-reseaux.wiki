@@ -89,18 +89,16 @@ Pour cela rendez-vous sur VMware.
 
 ## 3. Configurez le vswitch de votre hyperviseur afin d’avoir deux ports groups (VLANs)  
 
-
-
-## 4. Créez une troisième machine virtuelle qui servira de routeur entre ces deux ports groups  
-
-Créer la machine virtuelle (voir point 1 du wiki).
-
 <details>
 <summary>Ajouter 2 adaptateurs réseaux <b>port group 1</b> et <b>port group 2</b></summary>
     
    <img src="https://github.com/jclaerhout/Admin-des-reseaux/assets/93404848/2a863050-be8e-4cde-b42f-ddd3ff9f09fb" width="10000">
 
 </details>
+
+## 4. Créez une troisième machine virtuelle qui servira de routeur entre ces deux ports groups  
+
+Créer la machine virtuelle (voir point 1 du wiki).
 
 Sur le Router:
 
