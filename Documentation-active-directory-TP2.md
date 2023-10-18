@@ -22,3 +22,11 @@ Le client demandera des credentials au moment de la connexion :
 
 ### Étape 3 : Tester votre accès VPN au labo  
 Pour tester votre accès rendez-vous à l’adresse https://172.31.201.50/, et vérifier que vous avez accès à un écran de login Proxmox. Si c'est le cas, votre accés VPN est bien configuré!  
+
+# Prise en main de l'ESXi du groupe  
+## Accès à l'ESXi  
+
+Avec votre navigateur web, vous devez vous connecter à [l'hyperviseur du laboratoire](https://hyp-01.lssystem.be) grâce à vos identifiant labo fournis par les profs.  
+
+Vous arrivez sur un hyperviseur Proxmox. Il vous faudra trouver dans l’interface une VM ESXi dont l’identifiant est 4[GG]1, avec [GG] l’identifiant de votre groupe. Ce dernier est disponible sur le tableur “nommage et adressage” disponible au format PDF sur Moodle.  
+Connectez vous sur votre VM avec la console et changez la configuration IP pour lui attribuer l’adresse statique de votre premier hyperviseur (ESX1 mgmt IP). La gateway sera le .254.
