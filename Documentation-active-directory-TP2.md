@@ -32,16 +32,18 @@ Vous arrivez sur un hyperviseur Proxmox. Il vous faudra trouver dans l’interfa
 Connectez vous sur votre VM avec la console et changez la configuration IP.  
 
 <details>
-<summary> * "F2" pour configurer le système et connectez vous avec `login`: root et `pwd`: Test1234! (credentials à changer au plus vite!)</summary>  
+<summary> • "F2" pour configurer le système et connectez vous avec `login`: root et `pwd`: Test1234! (credentials à changer au plus vite!)</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/c783792b-ffc1-4f2e-8407-cb473041356a)  
 
 </details>  
+
 * Sélectionnez "Configure management network" (flèches directionnelles pour naviguer et entrée pour sélectionner)  
+
 * Sélectionnez "IPv4 configuration"  
 
 <details>
-<summary> * Entrez l'IP "ESX1 mgmt IP" de votre groupe avec un masque /24 et la gateway .254</summary>  
+<summary> • Entrez l'IP "ESX1 mgmt IP" de votre groupe avec un masque /24 et la gateway .254</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/b6f4c872-5bde-489b-b90a-c9154bc0f285)  
 
@@ -49,7 +51,7 @@ Connectez vous sur votre VM avec la console et changez la configuration IP.
 
 Une fois cela réalisé, activez votre VPN et entrez l'adresse "ESX1 mgmt IP" de votre machine dans un navigateur.  
 <details>
-<summary> Vous arrivez sur la page de connection ESXI Host client. Connectez vous avec les mêmes credentials que ci-dessus</summary>  
+<summary> Vous arrivez sur la page de connection ESXI Host client. Connectez vous avec les mêmes credentials que ci-dessus.</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/8f967cb9-5113-4cb4-8c71-eb460068920c)  
 
