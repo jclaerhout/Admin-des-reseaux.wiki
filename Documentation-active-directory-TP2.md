@@ -141,6 +141,8 @@ Une fois toutes ces étapes réalisées, vous êtes normalement en mesure de pas
 
 ## Installer un serveur Windows sur une VM  
 
+### Installation de la VM
+
 <details>
 <summary>Rendez-vous sur l'onglet "machines virtuelles" et cliquez sur "créer une machine virtuelle".</summary>  
 
@@ -186,3 +188,5 @@ Une fois toutes ces étapes réalisées, vous êtes normalement en mesure de pas
 </details>  
 
 Vous avez maintenant un recap de la configuration de la VM. Il reste plus qu'a cliquez sur terminer!
+
+### Installation de Windows Server sur la VM
