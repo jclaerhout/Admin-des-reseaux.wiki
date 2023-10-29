@@ -24,6 +24,7 @@ Le client demandera des credentials au moment de la connexion :
 Pour tester votre accès rendez-vous à l’adresse https://172.31.201.50/, et vérifier que vous avez accès à un écran de login Proxmox. Si c'est le cas, votre accés VPN est bien configuré!  
 
 # 1. Prise en main de l'ESXi du groupe  
+
 ## Accès à l'ESXi  
 
 Avec votre navigateur web, vous devez vous connecter à [l'hyperviseur du laboratoire](https://hyp-01.lssystem.be) grâce à vos identifiant labo fournis par les profs.  
@@ -134,4 +135,54 @@ Ensuite acceptez les options par défaut.
 
 </details>
 
-Une fois toutes ces étapes réalisées, vous êtes normalement en mesure de passer à la suite du labo : la création de VMs.
+Une fois toutes ces étapes réalisées, vous êtes normalement en mesure de passer à la suite du labo : la création de VMs.  
+
+# 2. Installation d'un serveur Windows Server  
+
+## Installer un serveur Windows sur une VM  
+
+<details>
+<summary>Rendez-vous sur l'onglet "machines virtuelles" et cliquez sur "créer une machine virtuelle".</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/b36c7f54-3aab-4e66-8d2f-494b215b2043)
+
+</details>
+
+<details>
+<summary>Sélectionnez "créer une machine virtuelle" et puis sur suivant</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/23c19f5e-7e65-4407-97ac-d7a4c048eff9)
+
+</details>  
+
+<details>
+<summary>Choisissez un nom pour votre VM est paramétrez les autres options comme sur le screenshot de ce point</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/13b26b3a-b846-42cb-80e8-b95f430556ef)
+
+</details>  
+
+<details>
+<summary>Sélectionnez la banque de données créé auparavant (ici datastore14)</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/1e0da064-7259-4761-9b22-39f18ed5f806)
+
+</details>  
+
+<details>
+<summary>Entrez les configurations de la VM => 2 cœurs, 2048Mo de RAM , 50Go de ROM et choisissez dans "provisionnement du disque" l’option " A provisionnement dynamique"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/2969a227-932e-496c-8beb-7daeb6e59229)
+
+</details>
+
+<details>
+<summary>Dans "lecteur de CD/DVD 1" choisissez "Fichier ISO banque de données" puis "parcourir" pour indiquer l’emplacement de l’ISO (disponible dans le datastore ISO (fichier SERVER_EVAL_x64FRE_en-us.iso) + "SELECTIONNER"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/b07ab72a-8dd9-48a1-a00b-863342874ceb)  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/a9b35f9a-247b-4e1c-afc7-cef8df47ed47)  
+
+</details>  
+
+Vous avez maintenant un recap de la configuration de la VM. Il reste plus qu'a cliquez sur terminer!
