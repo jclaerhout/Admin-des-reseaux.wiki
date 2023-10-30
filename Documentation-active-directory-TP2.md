@@ -226,4 +226,47 @@ Pour pouvoir bénéficier d’une interface graphique dans le cadre du labo.
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/021ecf2b-2285-48df-827e-c9b817d45a24)
 
-</details> 
+</details>  
+
+***
+
+### Installer les VMWare Tools  
+
+Dans ESXI host client, rendez-vous sur votre VM. Cliquez sur "Actions" puis "SE invité" et pour finir "Installer VMware Tools".  
+  
+<details>
+<summary>Dans l'explorateur de votre Windows server, un "DVD Drive (D:) Vmware" est apparu. Cliquez dessus et lancez "setup64.exe"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/cd5feab9-d1d2-4839-93b7-9180a2be54e6)
+
+</details>  
+
+Choisissez les options par défaut et redémarrer le serveur.  
+
+<details>
+<summary>Vérifiez que VMware tools est correctement installé en checkant sur l'ESXI Host Client</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/cd299335-0505-402f-9b7f-eb307474c702)
+
+</details>  
+
+## Changer le nom du server  
+
+<details>
+<summary>Rendez-vous sur le server manager et dans l'onglet Local server.</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/5bad016d-75df-4457-b09a-c0b64b42192a)
+
+</details>  
+
+<details>
+<summary>Cliquez sur le nom de la machine et ensuite sur "Change".</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/1ee835e9-3249-4524-bfdb-972091e98bf2)
+
+</details>  
+
+Donnez lui un nom, redémarrer la machine et vérifiez que les changement ont bien étaient appliqués.  
+
+### Configurer le bon fuseau horaire  
+
