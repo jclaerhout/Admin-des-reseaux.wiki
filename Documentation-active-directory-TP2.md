@@ -270,3 +270,17 @@ Donnez lui un nom, redémarrer la machine et vérifiez que les changement ont bi
 
 ### Configurer le bon fuseau horaire  
 
+<details>
+<summary>Suivez les étapes sur les screenshot.</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/9cbdd159-848b-4425-9a3a-876eb3436881)  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/57537ae9-48f1-4cc6-b111-837235df6657)
+
+</details>  
+
+Il est possible qu'après avoir mis le bon fuseau horaire, l'heure ne soit toujours pas correcte. Il faut alors la changer manuellement en cliquant sur "change date and time".  
+
+### Configurer le serveur avec un adressage IP statique  
+
+
