@@ -33,7 +33,7 @@ Vous arrivez sur un hyperviseur Proxmox. Il vous faudra trouver dans l’interfa
 Connectez vous sur votre VM avec la console et changez la configuration IP.  
 
 <details>
-<summary> • "F2" pour configurer le système et connectez vous avec `login`: root et `pwd`: Test1234! (credentials à changer au plus vite!)</summary>  
+<summary> • "F2" pour configurer le système et connectez vous avec `login`: root et `pwd`: Test1234! (credentials à changer au plus vite!).</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/c783792b-ffc1-4f2e-8407-cb473041356a)  
 
@@ -44,7 +44,7 @@ Connectez vous sur votre VM avec la console et changez la configuration IP.
 * Sélectionnez "IPv4 configuration"  
 
 <details>
-<summary> • Entrez l'IP "ESX1 mgmt IP" de votre groupe avec un masque /24 et la gateway .254</summary>  
+<summary> • Entrez l'IP "ESX1 mgmt IP" de votre groupe avec un masque /24 et la gateway .254.</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/b6f4c872-5bde-489b-b90a-c9154bc0f285)  
 
@@ -52,7 +52,7 @@ Connectez vous sur votre VM avec la console et changez la configuration IP.
 
 Une fois cela réalisé, activez votre VPN et entrez l'adresse "ESX1 mgmt IP" de votre machine dans un navigateur.  
 <details>
-<summary> Vous arrivez sur la page de connection ESXI Host client. Connectez vous avec les mêmes credentials que ci-dessus.</summary>  
+<summary>Vous arrivez sur la page de connection ESXI Host client. Connectez vous avec les mêmes credentials que ci-dessus.</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/8f967cb9-5113-4cb4-8c71-eb460068920c)  
 
@@ -63,7 +63,7 @@ Une fois cela réalisé, activez votre VPN et entrez l'adresse "ESX1 mgmt IP" de
 Pour que votre machine virtuelle possèdent le bon VLAN ID, il faut que vous configuriez correctement le Port Group correspondant dans votre ESXi :
 
 <details>
-<summary> Dans la configuration réseau de l’ESXi, cherchez le Port Group VMs. Son ID est pardéfaut 250. Remplacez cet ID par l’ID de VLAN qui vous a été attribué. </summary>  
+<summary> Dans la configuration réseau de l’ESXi, cherchez le Port Group VMs. Son ID est pardéfaut 250. Remplacez cet ID par l’ID de VLAN qui vous a été attribué.</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/7ee68e7e-83be-42d4-be4f-e24087c73cdc)
 
@@ -73,7 +73,7 @@ Pour que votre machine virtuelle possèdent le bon VLAN ID, il faut que vous con
 </details> 
 
 <details>
-<summary> Allez dans l’onglet “VMkernel NICs” et configurez le VMKernel attaché au PortGroupe SAN avec l’adresse IP de la colonne “ESX1 SAN IP”. </summary>  
+<summary> Allez dans l’onglet “VMkernel NICs” et configurez le VMKernel attaché au PortGroupe SAN avec l’adresse IP de la colonne “ESX1 SAN IP”.</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/ea00993a-30c4-4315-9f08-5ed4fb77bf58)  
 
@@ -90,24 +90,21 @@ Votre ESXi y accèdera via le protocole iSCSI.
 Pour configurer le datastore dédié à votre groupe :
 
 <details>
-<summary> Allez dans le menu “Stockage” de votre ESXi, et dans l’onglet “adaptateurs”. Vous y trouverez un adaptateur iSCSI. Cliquez sur "Configurer ISCSI"
-</summary>  
+<summary> Allez dans le menu “Stockage” de votre ESXi, et dans l’onglet “adaptateurs”. Vous y trouverez un adaptateur iSCSI. Cliquez sur "Configurer ISCSI".</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/25fc5291-52e8-4116-a20b-b5d6c8e99ddd)
 
 </details> 
 
 <details>
-<summary> Changer l'option “CHAP authentication" pour utiliser CHAP. Votre `login` est l’ID de votre groupe et le `pwd` est superIscsiSecret.
-</summary>  
+<summary> Changer l'option “CHAP authentication" pour utiliser CHAP. Votre `login` est l’ID de votre groupe et le `pwd` est superIscsiSecret.</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/d6bae0f2-7e7f-483d-8ac3-852474007973)
 
 </details>
 
 <details>
-<summary> Ajoutez un “dynamic discovery” pour qu’il pointe sur l’adresse IP correspondant au TrueNAS. Il s’agit de l’IP .1 du subnet de votre ESXi SAN IP. Dans mon cas, c'est "10.0.1.1"
-</summary>  
+<summary> Ajoutez un “dynamic discovery” pour qu’il pointe sur l’adresse IP correspondant au TrueNAS. Il s’agit de l’IP .1 du subnet de votre ESXi SAN IP. Dans mon cas, c'est "10.0.1.1".</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/670f2f85-48a9-4432-bd47-51e871ea1a93)
 
@@ -122,8 +119,7 @@ Et ceci apparaîtra dans l'onglet Stockage -> périphérique
 </details>
 
 <details>
-<summary> Créez ensuite un nouveau datastore (en plus du datastore ISO existant) sur l’espace de stockage du TrueNas.
-</summary>  
+<summary> Créez ensuite un nouveau datastore (en plus du datastore ISO existant) sur l’espace de stockage du TrueNas.</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/7cd0243c-bfa0-435d-9af3-31bc47f4437d)
 
@@ -151,35 +147,35 @@ Une fois toutes ces étapes réalisées, vous êtes normalement en mesure de pas
 </details>
 
 <details>
-<summary>Sélectionnez "créer une machine virtuelle" et puis sur suivant</summary>  
+<summary>Sélectionnez "créer une machine virtuelle" et puis sur suivant.</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/23c19f5e-7e65-4407-97ac-d7a4c048eff9)
 
 </details>  
 
 <details>
-<summary>Choisissez un nom pour votre VM est paramétrez les autres options comme sur le screenshot de ce point</summary>  
+<summary>Choisissez un nom pour votre VM est paramétrez les autres options comme sur le screenshot de ce point.</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/13b26b3a-b846-42cb-80e8-b95f430556ef)
 
 </details>  
 
 <details>
-<summary>Sélectionnez la banque de données créé auparavant (ici datastore14)</summary>  
+<summary>Sélectionnez la banque de données créé auparavant (ici datastore14).</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/1e0da064-7259-4761-9b22-39f18ed5f806)
 
 </details>  
 
 <details>
-<summary>Entrez les configurations de la VM => 2 cœurs, 2048Mo de RAM , 50Go de ROM et choisissez dans "provisionnement du disque" l’option " A provisionnement dynamique"</summary>  
+<summary>Entrez les configurations de la VM => 2 cœurs, 2048Mo de RAM , 50Go de ROM et choisissez dans "provisionnement du disque" l’option " A provisionnement dynamique".</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/2969a227-932e-496c-8beb-7daeb6e59229)
 
 </details>
 
 <details>
-<summary>Dans "lecteur de CD/DVD 1" choisissez "Fichier ISO banque de données" puis "parcourir" pour indiquer l’emplacement de l’ISO (disponible dans le datastore ISO (fichier SERVER_EVAL_x64FRE_en-us.iso) + "SELECTIONNER"</summary>  
+<summary>Dans "lecteur de CD/DVD 1" choisissez "Fichier ISO banque de données" puis "parcourir" pour indiquer l’emplacement de l’ISO (disponible dans le datastore ISO (fichier SERVER_EVAL_x64FRE_en-us.iso) + "SELECTIONNER".</summary>  
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/b07ab72a-8dd9-48a1-a00b-863342874ceb)  
 
@@ -189,4 +185,45 @@ Une fois toutes ces étapes réalisées, vous êtes normalement en mesure de pas
 
 Vous avez maintenant un recap de la configuration de la VM. Il reste plus qu'a cliquez sur terminer!
 
-### Installation de Windows Server sur la VM
+### Installation de Windows Server sur la VM  
+
+<details>
+<summary>Vous devriez maintenant voir apparaître votre VM "Windows_serveur" dans l'onglet "Machines virtuelles".</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/15f0cc29-09ee-4724-851b-f33f2d8613f0)
+
+</details>  
+
+<details>
+<summary>Sélectionnez la VM et cliquez sur "Mettre sous tension".</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/f67fec5b-78cb-4c5c-b0b7-26fcb03a0e39)
+
+</details>  
+
+<details>
+<summary>Patientez jusqu'à l'apparition du menu "Boot manager". Sélectionnez "EFI VMware Virtual SATA CDROM DRIVE" et appuyez sur n'importe quelle touche pour confirmer.</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/4ff16483-adca-4759-87af-5cf74f8e1158)
+
+</details>  
+
+Ensuite entrez les paramètres de langues et de clavier qui vous convienne et cliquez sur "Install now".  
+
+<details>
+<summary>choisissez la version Standard de Windows Server avec l’option “Desktop Experience”.</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/0ec0f117-f5ff-4345-878a-272a185d9830)  
+
+Pour pouvoir bénéficier d’une interface graphique dans le cadre du labo.  
+
+</details>  
+
+<details>
+<summary>Acceptez la licence et choisissez le type d'installation "custom". Installez l'OS sur le disque crée auparavant.</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/32dbf498-1421-48d7-81d2-d0e8e4b73a23)  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/021ecf2b-2285-48df-827e-c9b817d45a24)
+
+</details> 
