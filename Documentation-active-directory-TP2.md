@@ -283,4 +283,25 @@ Il est possible qu'après avoir mis le bon fuseau horaire, l'heure ne soit toujo
 
 ### Configurer le serveur avec un adressage IP statique  
 
+<details>
+<summary>Cliquez sur le texte à droite de Ethernet()</summary>  
 
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/71329c36-00d4-48ea-8e53-ea9526e2fcb6)
+
+</details>  
+
+Double cliquez sur Ethernet0 et ensuite sur propriétés.  
+
+<details>
+<summary>Double cliquez sur "Internet Protocol Version 4"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/a8648092-d92b-41ea-bb99-11423541d2a8)
+
+</details>  
+
+<details>
+<summary>Entrez l'adresse IP de votre choix dans le subnet de votre VM.</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/808b0bac-7fbc-4aec-9de9-c80121eae0ee)
+
+</details>  
