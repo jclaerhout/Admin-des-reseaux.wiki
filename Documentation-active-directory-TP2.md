@@ -250,7 +250,7 @@ Choisissez les options par défaut et redémarrer le serveur.
 
 </details>  
 
-## Changer le nom du server  
+### Changer le nom du server  
 
 <details>
 <summary>Rendez-vous sur le server manager et dans l'onglet Local server.</summary>  
