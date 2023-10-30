@@ -6,9 +6,9 @@ L’accès au datacenter est bien évidemment protégé, et pour y accéder, il 
 
 Pour cela, vous aurez besoin :  
 
-* d’un [client OpenVPN](https://openvpn.net/client/)  
-* d’un [fichier de configuration OpenVPN](https://ephec-my.sharepoint.com/:f:/g/personal/he202145_students_ephec_be/ErQnemklCXFPj9Ri3tga1jgBdmYZODvibu9TB71-5pxPww?e=fCNxCX)  
-* de credentials vous donnant accès à l’OpenVPN et aux hyperviseurs (fournis par les profs).  
+* D’un [client OpenVPN](https://openvpn.net/client/)  
+* D’un [fichier de configuration OpenVPN](https://ephec-my.sharepoint.com/:f:/g/personal/he202145_students_ephec_be/ErQnemklCXFPj9Ri3tga1jgBKRe8--oIxmbPMICWI2MrLA?e=TrSg3e)  
+* De credentials vous donnant accès à l’OpenVPN et aux hyperviseurs (fournis par les profs).  
 
 ### Étape 1 : Installation d’un client OpenVPN  
 Installer le client OpenVPN sur votre machine personnelle. Vous pouvez le trouver en cliquant sur le lien dans la liste à puces ci-dessus.  
