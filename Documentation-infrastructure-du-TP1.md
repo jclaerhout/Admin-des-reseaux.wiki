@@ -9,7 +9,7 @@
 ● [l’ISO d’installation de centos](http://mirror.centos.org/centos/7/os/x86_64/) (iso netinstall)  
 
 ## 1. Installer un hyperviseur VMware ESXi dans une VM sur votre machine locale  
-
+> Rédigé par Julien Claerhout
 ### Création de votre VM local 
 <ins>Sur VMware :</ins>  
 * File -> New Virtual Machine  
@@ -41,6 +41,8 @@ Ce qui est souligné en rouge est l'adresse IPv4 à rentrer dans votre navigateu
 Faites-le et passez au point suivant.  
 
 ## 2.  Installer sur l'hyperviseur du point 1 deux VMs centos 7 (ou autre).  
+> Rédigé par Julien Claerhout  
+ 
 Il va falloir y installer les packages appropriés pour que : 
 * La première puisse servir de client  
 * La seconde puisse servir de serveur web  
