@@ -5,6 +5,7 @@
 <summary>2. Documentation active directory TP2</summary>  
 
 * [Configuration de l'accès au laboratoire](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Configuration-de-l%E2%80%99acc%C3%A8s-au-laboratoire)  
-* [Prise en main de l'ESXI du groupe](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Prise-en-main-de-l'ESXI-du-groupe)  
+* [1. Prise en main de l'ESXI du groupe](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Prise-en-main-de-l'ESXI-du-groupe)  
+* [2. Installation d'un serveur Windows Serveur](https://github.com/jclaerhout/Admin-des-reseaux/wiki/2.-Installation-d'un-serveur-Windows-Server)
 
 </details>
