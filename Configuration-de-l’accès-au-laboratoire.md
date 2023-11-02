@@ -1,4 +1,4 @@
-# Configuration de l’accès au laboratoire  
+> Rédigé par Julien Claerhout
 
 Dans le cadre des travaux pratiques du cours d'Administration des réseaux, on travail sur un datacenter TI. Ce datacenter est composé d’un ensemble de serveurs sur lesquels tournent des hyperviseurs.  
 Cela va permettre la création de machines et de réseaux virtuels de manière souple, sur les serveurs physiques.
