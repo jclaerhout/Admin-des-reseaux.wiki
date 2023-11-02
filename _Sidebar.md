@@ -1,3 +1,9 @@
 [Home](https://github.com/jclaerhout/Admin-des-reseaux/wiki)  
 1. [Documentation infrastructure du TP1](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Documentation-infrastructure-du-TP1)  
-2. [Documentation active directory TP2](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Documentation-active-directory-TP2)  
+
+<details>  
+<summary>2. Documentation active directory TP2</summary>  
+
+* [Configuration de l'accès au laboratoire](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Configuration-de-l%E2%80%99acc%C3%A8s-au-laboratoire)  
+
+</details>
