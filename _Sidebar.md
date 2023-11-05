@@ -8,5 +8,6 @@
 * [1. Prise en main de l'ESXI du groupe](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Prise-en-main-de-l'ESXI-du-groupe)  
 * [2. Installation d'un serveur Windows Serveur](https://github.com/jclaerhout/Admin-des-reseaux/wiki/2.-Installation-d'un-serveur-Windows-Server)
 * [3. Installation des autres VMs](https://github.com/jclaerhout/Admin-des-reseaux/wiki/3.-Installation-des-autres-VMs)
+* [4. Questions](https://github.com/jclaerhout/Admin-des-reseaux/wiki/4.-Questions)
 
 </details>
