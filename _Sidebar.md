@@ -7,5 +7,6 @@
 * [Configuration de l'accès au laboratoire](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Configuration-de-l%E2%80%99acc%C3%A8s-au-laboratoire)  
 * [1. Prise en main de l'ESXI du groupe](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Prise-en-main-de-l'ESXI-du-groupe)  
 * [2. Installation d'un serveur Windows Serveur](https://github.com/jclaerhout/Admin-des-reseaux/wiki/2.-Installation-d'un-serveur-Windows-Server)
+* [3. Installation des autres VMs](https://github.com/jclaerhout/Admin-des-reseaux/wiki/3.-Installation-des-autres-VMs)
 
 </details>
