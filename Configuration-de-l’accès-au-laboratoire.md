@@ -21,4 +21,4 @@ Le client demandera des credentials au moment de la connexion :
 `Pwd`   : récupérez-le auprès de votre professeur.  
 
 ### Étape 3 : Tester votre accès VPN au labo  
-Pour tester votre accès, rendez-vous à l’adresse https://172.31.201.50/, et vérifier que vous avez accès à un écran de login Proxmox. Si c'est le cas, votre accés VPN est bien configuré!  
+Pour tester votre accès, rendez-vous à l’adresse https://172.31.201.50/, et vérifiez que vous avez accès à un écran de login Proxmox. Si c'est le cas, votre accès VPN est bien configuré!  
