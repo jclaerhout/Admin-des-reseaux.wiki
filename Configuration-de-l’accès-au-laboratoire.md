@@ -8,7 +8,7 @@ Pour cela, vous aurez besoin :
 
 * D’un [client OpenVPN](https://openvpn.net/client/)  
 * D’un [fichier de configuration OpenVPN](https://ephec-my.sharepoint.com/:f:/g/personal/he202145_students_ephec_be/ErQnemklCXFPj9Ri3tga1jgBKRe8--oIxmbPMICWI2MrLA?e=TrSg3e)  
-* De credentials vous donnant accès à l’OpenVPN et aux hyperviseurs (fournis par les profs).  
+* De credentials vous donnant accès à l’OpenVPN et aux hyperviseurs (fournis par les professeurs).  
 
 ### Étape 1 : Installation d’un client OpenVPN  
 Installer le client OpenVPN sur votre machine personnelle. Vous pouvez le trouver en cliquant sur le lien dans la liste à puces ci-dessus.  
