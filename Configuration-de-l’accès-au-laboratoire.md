@@ -1,6 +1,6 @@
 > Rédigé par Julien Claerhout
 
-Dans le cadre des travaux pratiques du cours d'Administration des réseaux, on travail sur un datacenter TI. Ce datacenter est composé d’un ensemble de serveurs sur lesquels tournent des hyperviseurs.  
+Dans le cadre des travaux pratiques du cours d'Administration des réseaux, nous travaillons sur un datacenter TI. Ce datacenter est composé d’un ensemble de serveurs sur lesquels tournent des hyperviseurs.  
 Cela va permettre la création de machines et de réseaux virtuels de manière souple, sur les serveurs physiques.
 L’accès au datacenter est bien évidemment protégé, et pour y accéder, il faut passer par un VPN OpenVPN.  
 
