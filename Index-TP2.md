@@ -1,4 +1,4 @@
-Cette documentation a été réalisée par : 
+### Cette documentation a été réalisée par : 
 
 **Groupe 3TL2-5**
 
@@ -9,5 +9,6 @@ Justin Hespel Louis | JHespelLouis |
 Florian Scalais | Fscalais |
 Alassane Wone | AlassaneWone |  
 
-Les dates de rédactions sont reprises en haut de chaque page.  
-Pour naviguer dans la documentation, utilisez la sidebar.
+> Les dates de rédactions sont reprises en haut de chaque page.  
+
+> Pour naviguer dans la documentation, utilisez la sidebar.
