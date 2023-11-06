@@ -1,5 +1,3 @@
-> Rédigé par Julien Claerhout
-
 # 1. Prise en main de l'ESXi du groupe  
 
 ## Accès à l'ESXi  
