@@ -1,3 +1,5 @@
+> Rédigé le 30/10/23
+
 # 1. Prise en main de l'ESXi du groupe  
 
 ## Accès à l'ESXi  
