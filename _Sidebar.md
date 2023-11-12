@@ -1,8 +1,8 @@
 [Home](https://github.com/jclaerhout/Admin-des-reseaux/wiki)  
-1. [Documentation infrastructure du TP1](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Documentation-infrastructure-du-TP1)  
+1. [Doc infrastructure du TP1](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Documentation-infrastructure-du-TP1)  
 
 <details>  
-<summary>2. Documentation installation Windows server TP2</summary>  
+<summary>2. Doc installation Windows server TP2</summary>  
 
 * [Index](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Index-TP2)
 * [Configuration de l'accès au laboratoire](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Configuration-de-l%E2%80%99acc%C3%A8s-au-laboratoire)  
@@ -14,7 +14,7 @@
 </details>
 
 <details>  
-<summary>3. Documentation Active Directory TP3</summary>  
+<summary>3. Doc Active Directory TP3</summary>  
 
 * [Index](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Index-TP3)
 * [1. Gestion de l’AD avec la console ADUC](https://github.com/jclaerhout/Admin-des-reseaux/wiki/1.-Gestion-de-l%E2%80%99AD-avec-la-console-ADUC)
