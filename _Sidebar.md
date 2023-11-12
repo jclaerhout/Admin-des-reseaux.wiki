@@ -5,7 +5,7 @@
 <summary>2. Documentation installation Windows server TP2</summary>  
 
 * [Index](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Index-TP2)
-* [Configuration de l'accès au laboratoire](https://github.com/jclaerhout/Admin-des-reseaux/wiki/1.-Gestion-de-l%E2%80%99AD-avec-la-console-ADUC)  
+* [Configuration de l'accès au laboratoire](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Configuration-de-l%E2%80%99acc%C3%A8s-au-laboratoire)  
 * [1. Prise en main de l'ESXI du groupe](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Prise-en-main-de-l'ESXI-du-groupe)  
 * [2. Installation d'un serveur Windows Serveur](https://github.com/jclaerhout/Admin-des-reseaux/wiki/2.-Installation-d'un-serveur-Windows-Server)
 * [3. Installation des autres VMs](https://github.com/jclaerhout/Admin-des-reseaux/wiki/3.-Installation-des-autres-VMs)
@@ -17,7 +17,7 @@
 <summary>3. Documentation Active Directory TP3</summary>  
 
 * [Index](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Index-TP3)
-* [1. Gestion de l’AD avec la console ADUC](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Gestion-de-l%E2%80%99AD-avec-la-console-ADUC)
+* [1. Gestion de l’AD avec la console ADUC](https://github.com/jclaerhout/Admin-des-reseaux/wiki/1.-Gestion-de-l%E2%80%99AD-avec-la-console-ADUC)
 * [2. Gestion de domaine](https://github.com/jclaerhout/Admin-des-reseaux/wiki/2.-Gestion-de-domaine)
 * [3. Scripting]()
 
