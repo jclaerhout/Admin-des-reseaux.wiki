@@ -54,13 +54,74 @@ _Cette page contient la configuration de cet ESX_
 
 ## Connectez vous sur le GUI de votre ESX et effectuez les configurations suivantes.  
 
-o Créez un vSwitch VMs ayant comme uplink vmnic3  
-o Créez un vSwitch SAN ayant comme uplink vmnic2  
-o Créez un vSwitch vMotion ayant comme uplink vmnic1  
-o Supprimez le Port Group VM Network  
-o Creéz un port group VMs sur le vSwitch VMs en lui attribuant le VLAN ID ad-hoc  
-o Creéz un port group SAN sur le vSwitch SAN  
-o Creéz un port group vMotion sur le vSwitch vMotion  
+<details>  
+<summary>Créez un vSwitch VMs ayant comme uplink vmnic3.</summary>  
+
+* Sur votre ESXi Host client, sélectionnez "Mise en réseau" et "Ajouter un commutateur virtuel standard".  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/f43e6126-ca70-46d0-a6ce-e9eb42200de3)  
+* Nommez le vSwitch "VMs" et mettez l'uplink en "vmnic3".  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/4559083d-8207-4165-8c4d-fc20981061b1)  
+* Si tout s'est bien passé, votre vSwitch apparait comme ceci : 
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/8d73b9a4-b590-454d-9c1d-c07fa7cdf21b)
+
+</details>
+
+<details>  
+<summary>Créez un vSwitch SAN ayant comme uplink vmnic2.</summary>  
+
+* Même étapes que le point précédent mais en nommant le vSwitch "SAN" et mettez l'uplink à "vmnic2".  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/d2873844-57e4-4072-9a59-c5c2501fb4d9)  
+
+</details>  
+
+<details>  
+<summary>Créez un vSwitch vMotion ayant comme uplink vmnic1.</summary>  
+
+* Même étapes que les deux points précédents mais en nommant le vSwitch "vMotion" et mettez l'uplink à "vmnic1".  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/9fe531ab-23ae-4131-98e8-0eb2166fb724)  
+
+</details>
+
+<details>  
+<summary>Supprimez le Port Group VM Network.</summary>  
+
+* Rendez-vous dans l'onglet "Groupes de ports" de la page "Mise en réseau"  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/6f124201-64f0-4e67-bc12-44c1f47bef79)  
+
+* Cliquez droit sur le port group "VM Network" et cliquez sur supprimer.  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/9ad0662e-96a4-49cf-a18a-31c291bd848b)  
+
+</details>
+
+<details>  
+<summary>Creéz un port group VMs sur le vSwitch VMs en lui attribuant le VLAN ID ad-hoc. (Pour nous "214")</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/d3714730-8cf4-498a-9701-05fc7a0b6ce0)  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/1addbb09-2c69-4a6b-af04-f1670c27651b)  
+
+* Si tout s'est bien passé votre Port Group apparait comme ceci : 
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/51ddb1e3-1a37-48f5-8bac-75db4de13df9)
+
+</details>
+
+<details>  
+<summary>Creéz un port group SAN sur le vSwitch SAN</summary>  
+
+* Même étapes que pour le point précédent mais en nommant le Port Group "SAN" et en choisissant le vSwitch "SAN".  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/9fca133d-c4ea-4a53-bf37-b0ad5139f922)  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/0b11c907-c40d-4c72-9a13-bf2c9d808e7f)  
+
+</details>
+
+<details>  
+<summary>Creéz un port group vMotion sur le vSwitch vMotion</summary>  
+
+* Même étapes que pour le point précédent mais en nommant le Port Group "vMotion" et en choisissant le vSwitch "vMotion".  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/e931750f-7978-4282-9175-e18ffd5416e4)  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/ab8aa5a5-b8c2-4ca3-8822-6185f5197484)  
+
+</details>
+
 o Creéz un VMKernel dans le port group SAN avec l’IP ad-hoc  
 o Créez un adaptateur de stockage iSCSI  
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Activez l’authentification CHAP  
