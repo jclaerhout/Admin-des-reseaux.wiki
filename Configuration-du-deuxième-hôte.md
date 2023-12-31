@@ -143,7 +143,7 @@ _Cette page contient la configuration de cet ESX_
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Liez le VMKernel attaché au port group SAN  
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Introduisez l’IP ad-hoc(10.0.1.1) dan le champ ‘dynamic discovery’  
 
-![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/d4316066-c86c-482d-8593-a267668b3a6f)
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/56b23bd4-8bd7-454f-bbab-605a089d5514)  
 
 </details>
 
