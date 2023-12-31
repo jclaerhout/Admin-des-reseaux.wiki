@@ -149,7 +149,8 @@ _Cette page contient la configuration de cet ESX_
 
 ## Connectez vous sur la console vCenter avec vos identifiants labo  
 
-> Celle-ci est joignable sur le FQDN vcenter.ephec-ti.labo. Si la résolution DNS ne fonctionne pas, créez une entrée statique 172.31.91.100 dans votre fichier host.
+> Celle-ci est joignable sur le FQDN vcenter.ephec-ti.labo.  
+> Si la résolution DNS ne fonctionne pas, créez une entrée statique 172.31.91.100 dans votre fichier host.
 
 <details>  
 <summary>Création d'une entrée statique dans le fichier hosts.</summary>  
@@ -160,8 +161,9 @@ _Cette page contient la configuration de cet ESX_
 * Modifiez le fichier "hosts".  
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/db92c6fd-1bcf-4e8c-9296-d0c8b846df86)
 
-
 </details>
+
+Au moyen d'un navigateur web rendez-vous sur le [Vcenter](https://vcenter.ephec-ti.labo/)
 
 ## Créez un cluster dans le Datacenter ‘Labo’ et ajoutez-y vos ESX  
 
