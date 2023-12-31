@@ -37,6 +37,7 @@
 <summary>5. Vcenter</summary>  
 
 * [Index](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Index-TP5)  
-* [Configuration du deuxième hôte](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Configuration-du-deuxi%C3%A8me-h%C3%B4te)
+* [Configuration du deuxième hôte](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Configuration-du-deuxi%C3%A8me-h%C3%B4te)  
+* [Configuration vCenter](https://github.com/jclaerhout/Admin-des-reseaux/wiki/Configuration-vCenter)
 
 </details> 
