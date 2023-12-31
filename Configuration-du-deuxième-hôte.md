@@ -165,6 +165,22 @@ _Cette page contient la configuration de cet ESX_
 
 Au moyen d'un navigateur web rendez-vous sur le [Vcenter](https://vcenter.ephec-ti.labo/)
 
+<details>  
+<summary>Si tout s'est bien déroulé vous atterrissez sur cette page</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/3a050f8c-afd6-4541-b348-6cf44b330c54)  
+
+</details>
+
+* Cliquez sur "Lancer vSphere client" et connectez vous avec vos identifiants labo. (Ceux utilisé pour se connecter au proxmox)
+
+<details>  
+<summary>Vous êtes maintenant sur le vSphere Client</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/33b5f2ce-904e-44a2-a4e5-026817167327)  
+
+</details>
+
 ## Créez un cluster dans le Datacenter ‘Labo’ et ajoutez-y vos ESX  
 
 ## Activez le vMotion sur le vmKernel ‘Management Network’  
