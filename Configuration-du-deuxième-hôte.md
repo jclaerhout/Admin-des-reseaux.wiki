@@ -122,7 +122,17 @@ _Cette page contient la configuration de cet ESX_
 
 </details>
 
-o Creéz un VMKernel dans le port group SAN avec l’IP ad-hoc  
+<details>  
+<summary>Creéz un VMKernel dans le port group SAN avec l’IP ad-hoc. (Pour nous : 10.0.1.114)</summary>  
+
+* Rendez-vous dans le menu "NIC VMKernel" de la page "Mise en réseau" et cliquez sur "Ajouter un NIC VMKernel"  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/47af4635-b473-475f-9fe3-8fae51e44115)  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/22c01bbf-1476-4a87-a669-6fdd15d96b9f)
+
+</details>
+
 o Créez un adaptateur de stockage iSCSI  
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Activez l’authentification CHAP  
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Liez le VMKernel attaché au port group SAN  
