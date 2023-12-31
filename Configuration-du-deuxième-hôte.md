@@ -133,10 +133,19 @@ _Cette page contient la configuration de cet ESX_
 
 </details>
 
-o Créez un adaptateur de stockage iSCSI  
+<details>  
+<summary>Créez un adaptateur de stockage iSCSI.</summary>  
+
+* Rendez-vous dans l'onglet "Adapteurs" de la page "Stockage" et cliquez sur "ISCSI logiciel"  
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/e237eabf-4367-45d2-9c01-79908eb96578)  
+
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Activez l’authentification CHAP  
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Liez le VMKernel attaché au port group SAN  
-&nbsp;&nbsp;&nbsp;&nbsp;▪ Introduisez l’IP ad-hoc dan le champ ‘dynamic discovery’  
+&nbsp;&nbsp;&nbsp;&nbsp;▪ Introduisez l’IP ad-hoc(10.0.1.1) dan le champ ‘dynamic discovery’  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/d4316066-c86c-482d-8593-a267668b3a6f)
+
+</details>
 
 ## Connectez vous sur la console vCenter avec vos identifiants labo  
 
