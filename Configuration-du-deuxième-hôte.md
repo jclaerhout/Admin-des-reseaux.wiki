@@ -66,3 +66,13 @@ o Créez un adaptateur de stockage iSCSI
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Activez l’authentification CHAP  
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Liez le VMKernel attaché au port group SAN  
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Introduisez l’IP ad-hoc dan le champ ‘dynamic discovery’  
+
+## Connectez vous sur la console vCenter avec vos identifiants labo  
+
+> Celle-ci est joignable sur le FQDN vcenter.ephec-ti.labo. Si la résolution DNS ne fonctionne pas, créez une entrée statique 172.31.91.100 dans votre fichier host.
+
+## Créez un cluster dans le Datacenter ‘Labo’ et ajoutez-y vos ESX  
+
+## Activez le vMotion sur le vmKernel ‘Management Network’  
+
+## Validez que vous pouvez migrer vos VM d’un hote à l’autre  
