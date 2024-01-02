@@ -36,6 +36,20 @@ Au moyen d'un navigateur web rendez-vous sur le [Vcenter](https://vcenter.ephec-
 
 ## Créez un cluster dans le Datacenter ‘Labo’ et ajoutez-y vos ESX  
 
+<details>  
+<summary>Cliquez sur l'icone "base de données" et cliquez sur "Labo"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/f8b53243-bf70-4558-830b-f8c5bd12c839)
+
+</details>  
+
+<details>  
+<summary>Ensuite, cliquez sur "Actions" et puis sur "Nouveau cluster"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/aa3c426f-e205-46da-9aed-46567f055899)
+
+</details>
+
 ## Activez le vMotion sur le vmKernel ‘Management Network’  
 
 ## Validez que vous pouvez migrer vos VM d’un hote à l’autre  
