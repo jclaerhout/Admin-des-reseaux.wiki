@@ -50,6 +50,56 @@ Au moyen d'un navigateur web rendez-vous sur le [Vcenter](https://vcenter.ephec-
 
 </details>
 
+<details>  
+<summary>Donnez un nom au cluster et activer les options "vSphere DRS" et "vSphere HA"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/a12a0761-3a9d-4feb-9e2d-486acd0c8a67)
+
+* Cliquez sur terminer et validé la configuration  
+
+**HA (High Availability) :**  
+Fonctionnalité activable sur un cluster. Cette fonctionnalité utilise de la technologie vMotion pour limiter l’impact de la panne ou de la mise en
+maintenance d’un hôte en redémarrant ses machines virtuelles vers un autre hôte du cluster.
+
+**DRS (Distributed Resource Scheduler) :**  
+Fonctionnalité activable sur un cluster. Cette fonctionnalité utilise la technologie vMotion pour distribuer la charge sur les hôtes en
+déplaçant proactivement les VMs des hôtes les plus chargés vers des hôtes moins sollicités.
+
+_Notez que les performances de ces fonctionnalités (HA et DRS) sont hautement améliorées si tous les hôtes partagent le même espace de stockage. D'une part cela permet de récupérer les VM des hôtes en panne, d’autre part cela évite la nécessité d’un déplacement du stockage des VMs en cas de déplacement proactif._
+
+</details>
+
+<details>  
+<summary>Votre cluster est maintenant créer dans le datacenter "Labo"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/14b8fa6a-d1ac-4147-a11a-f7077cd4e1f1)
+
+</details>
+
+<details>  
+<summary>Il reste à ajouter des hôtes dans votre nouveau cluster</summary>  
+
+* Dans votre cluster, rendez-vous sur l'onglet "démarrage rapide" et dans la section "Ajouter des hôtes", cliquez sur "Ajouter".  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/8d264896-dddd-4ad4-98d1-564b32b9f524)  
+
+* Entrez les adresses ip, noms d'utilisateurs et mots de passe de vos hôtes.  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/96b70b00-2951-438c-bfc7-0251e67cd155)  
+
+* Il vous sera peut être demander de vérifier manuellement les certificats sécurité.  
+Si tel est le cas, cochez les cases des hôtes dont vous avez confiance.  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/9fc1a67f-8411-4712-a244-4b387a6c6d1f)
+
+* Cliquez sur "suivant" et "terminer" pour en finir avec l'ajout des hôtes. 
+
+* Vos hôtes apparaissent désormais dans votre cluster.  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/67d0c621-4e8a-493d-b1c3-a72122509511)  
+
+</details>
+
 ## Activez le vMotion sur le vmKernel ‘Management Network’  
 
 ## Validez que vous pouvez migrer vos VM d’un hote à l’autre  
