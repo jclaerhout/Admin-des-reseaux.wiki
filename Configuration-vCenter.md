@@ -102,4 +102,27 @@ Si tel est le cas, cochez les cases des hôtes dont vous avez confiance.
 
 ## Activez le vMotion sur le vmKernel ‘Management Network’  
 
+<details>  
+<summary>Rendez-vous dans le menu "Configurer" de l'un de vos deux hôtes et cliquez sur "Adaptateurs VMKernel"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/22b24c16-2218-4f4f-8d04-f1d3cac41ee5)  
+
+</details>
+
+<details>  
+<summary>Cliquez sur le menu hamburger de l'adaptateur vmk0(Management Network) et cliquez sur "Modifier"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/b362ee1a-d3d0-4d32-a1d1-c2f131179d05)
+
+</details>
+
+<details>  
+<summary>Activez l'option "vMotion"</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/994b9c7b-590a-431f-b014-b8345e1b9fb6)  
+
+</details>
+
+_Faites la même chose pour votre second hôte._
+
 ## Validez que vous pouvez migrer vos VM d’un hote à l’autre  
