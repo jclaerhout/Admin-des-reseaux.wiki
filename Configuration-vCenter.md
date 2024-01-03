@@ -142,4 +142,34 @@ Si tel est le cas, cochez les cases des hôtes dont vous avez confiance.
 
 _Faites la même chose pour votre second hôte._
 
-## Validez que vous pouvez migrer vos VM d’un hote à l’autre  
+## Validez qu'il est maintenant possible de migrer les VM d’un hôte à l’autre  
+
+<details>  
+<summary>Sélectionnez une de vos VM et cliquez sur "Actions" puis "Migrer"</summary>  
+
+* L'on peut voir sur le screenshot ci dessous que la VM se trouve sur l'hôte 172.31.201.14
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/2662149b-7a67-4951-8de2-302c4f0fbe02)  
+
+</details>
+
+<details>  
+<summary>Sélectionnez le type de migration</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/aabfedb9-e229-47ca-8232-01707d2bda0d)
+
+</details>
+
+<details>  
+<summary>Sélectionnez l'hôte vers lequel migrer votre VM.</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/49769075-2f69-45de-b9c3-7629ea1fbce3)
+
+</details>
+
+<details>  
+<summary>---</summary>  
+
+
+
+</details>
