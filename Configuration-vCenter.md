@@ -123,6 +123,23 @@ Si tel est le cas, cochez les cases des hôtes dont vous avez confiance.
 
 </details>
 
+<details>  
+<summary>Si l'option vMotion d'un hôte est grisée, effectuer ces étapes.</summary>  
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/c6c0bf55-9a63-43f0-843e-be693c6ac380)
+
+* Rendez-vous sur l'ESXi Host Client de votre hôte, dans la section "Mise en réseau" --> "NIC VMKernel"
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/72c15fd6-7749-4b00-9b7b-96fb59d09f5c)
+
+* Cliquez droit sur le VMKernel "vMotion" et supprimé le.
+
+![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/0a585097-c335-43a8-8904-37ea15b77fb3)
+
+* **L'option vMotion ne devrait plus être grisée.**
+
+</details>
+
 _Faites la même chose pour votre second hôte._
 
 ## Validez que vous pouvez migrer vos VM d’un hote à l’autre  
