@@ -100,7 +100,7 @@ Si tel est le cas, cochez les cases des hôtes dont vous avez confiance.
 
 </details>
 
-## Activez le vMotion sur le vmKernel ‘Management Network’  
+## Activez le vMotion sur le VMKernel ‘Management Network’  
 
 <details>  
 <summary>Rendez-vous dans le menu "Configurer" de l'un de vos deux hôtes et cliquez sur "Adaptateurs VMKernel"</summary>  
