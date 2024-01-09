@@ -121,6 +121,10 @@ Si tel est le cas, cochez les cases des hôtes dont vous avez confiance.
 
 ![image](https://github.com/jclaerhout/Admin-des-reseaux/assets/115146900/994b9c7b-590a-431f-b014-b8345e1b9fb6)  
 
+vMotion est la technologie propriétaire de VMWare utilisée pour migrer une machine virtuelle d’un hôte à un autre dans le même datacenter virtuel. Elle permet de déplacer autant les ressources de calcul (CPU/RAM d’un hôte) que l’espace de stockage.
+Une des grandes forces de cette technologie est qu’elle permet de déplacer des machines virtuelles pendant son fonctionnement sans interruption.
+Les deux hôtes doivent cependant partager les mêmes configuration réseau (port group) et avoir la fonctionnalité vMotion activée sur au moins une de ses interfaces physique.
+
 </details>
 
 <details>  
